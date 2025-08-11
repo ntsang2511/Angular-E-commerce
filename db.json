@@ -1,0 +1,51 @@
+{
+  "seller": [
+    {
+      "name": "sang",
+      "email": "testing@gmail.com",
+      "password": "123",
+      "id": "1"
+    },
+    {
+      "id": "5da9",
+      "name": "test",
+      "password": "123",
+      "email": "sang@gmail.com"
+    },
+    {
+      "id": "f5c3",
+      "name": "test312",
+      "password": "123",
+      "email": "haha@gmail.com"
+    },
+    {
+      "id": "8c59",
+      "name": "123",
+      "password": "123",
+      "email": "123@gmail.com"
+    },
+    {
+      "id": "cb28",
+      "name": "tests123",
+      "password": "tests123",
+      "email": "tests123@gmail.com"
+    },
+    {
+      "id": "ac24",
+      "name": "sangdangtest",
+      "password": "123",
+      "email": "testing@gmail.com"
+    }
+  ],
+  "products": [
+    {
+      "id": "5c5d",
+      "name": "Ghế công thái học thế hệ mới express1",
+      "price": "30000000",
+      "category": "3",
+      "color": "red",
+      "description": "This super cool",
+      "image": "https://akkogear.com.vn/wp-content/uploads/2024/11/anh-1.jpg"
+    }
+  ]
+}
